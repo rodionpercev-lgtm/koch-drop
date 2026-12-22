@@ -1,0 +1,12 @@
+{
+  "name": "koch-drop-server",
+  "version": "1.0.0",
+  "description": "KOCH DROP battle server",
+  "main": "kochdrop-battle-server.js",
+  "scripts": {
+    "start": "node kochdrop-battle-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
